@@ -1,0 +1,25 @@
+PRICING GUIDE
+
+Basic Plan - $20/month
+Pro Plan - $50/month
+Enterprise Plan - $100/month
+
+
+TECHNICAL MANUAL
+
+Application crashes may occur due to unsupported file formats.
+Clear cache and restart application.
+
+
+ACCOUNT FAQ
+
+Password reset can be done through Forgot Password.
+
+
+COMPANY POLICY
+
+Refund requests require supervisor approval.
+
+Subscription cancellation requires supervisor approval.
+
+Account closure requires supervisor approval.
